@@ -1,0 +1,110 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*
+!.env.example
+!.env.*.example
+
+# Secrets and keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+secrets/
+secret/
+credentials/
+*.secret
+*.secrets
+secrets.*
+
+# Cloud/service credentials
+service-account*.json
+firebase-admin*.json
+gcp-key*.json
+aws-credentials*
+
+# Local databases and dumps
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.dump
+*.sql
+
+# Logs
+*.log
+logs/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Docker volumes
+pgdata/
+ollama_data/
+storage_data/
+
+# Storage
+backend/storage/
+storage/
+uploads/
+tmp/
+temp/
+
+# Sensitive data artifacts (OCR/AI)
+data/raw/
+data/interim/
+data/processed/
+datasets/
+artifacts/
+checkpoints/
+models/
+
+# Local runtime files
+*.pid
+*.pid.lock
+
+# Docker/local overrides
+docker-compose.override.yml
+docker-compose.local.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Alembic
+alembic/versions/*.pyc
